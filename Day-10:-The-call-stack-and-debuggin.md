@@ -9,4 +9,3 @@
 - Syntax error: when something cant be parsed in terms of syntax
 - Range error: invalid length
 - Type error: the object you are trying to use is incompatible
-- 

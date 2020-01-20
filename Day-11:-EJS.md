@@ -4,5 +4,7 @@
 - You can pass EJS a template string 
 ```let ejs = require('ejs'),
     people = ['geddy', 'neil', 'alex'],
-    html = ejs.render('<%= people.join(", "); %>', {people: people});```
-- 
+    html = ejs.render('<%= people.join(", "); %>', {people: 
+    people});```
+- You can iterate and use if/else statements 
+- You can create variables and insert their values into HTML

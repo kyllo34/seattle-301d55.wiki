@@ -8,3 +8,4 @@
 - The post method is used by the browser to talk to the server when asking for a response that takes into account the data provided in the body of the HTTP request.
 - Never use GE to send a password as you risk displaying it in the URL bar
 - Post is the preferred method for sending a large amount of data
+- Partials are native to EJS and are best for reusable HTML code such as footers, headers, and nav bars.

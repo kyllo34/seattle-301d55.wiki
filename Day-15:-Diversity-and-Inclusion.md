@@ -1,0 +1,5 @@
+- In 2014 70% of the tech workforce was occupied by males.
+- There is a strong correlation with the marketing of video games to males as one of the root causes of this disparity.
+- As a result women typically opt out of tech related educational pursuits and thus the disparity is reinforced.
+- Diverse teams are smarter and more creative so this cycle needs to be broken. Diverse companies perform better
+- The tech industry is creating vast opportunity and that by excluding certain groups from that opportunity the industry is perpetuating and exacerbating existing social inequality.
